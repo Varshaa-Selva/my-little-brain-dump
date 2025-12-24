@@ -1,73 +1,107 @@
-# Welcome to your Lovable project
+This Is Not a Project
 
-## Project info
+This is not a solution.
+This is not a product.
+This is just something I felt like building.
 
-**URL**: https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID
+What is this?
 
-## How can I edit this code?
+It looks like a project.
+But it doesn’t really behave like one.
 
-There are several ways of editing your application.
+Instead, it:
 
-**Use Lovable**
+overthinks small things
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and start prompting.
+reacts emotionally for no reason
 
-Changes made via Lovable will be committed automatically to this repo.
+sometimes comforts
 
-**Use your preferred IDE**
+sometimes judges
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+and sometimes stays completely silent
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+There’s no task to complete.
+Nothing to figure out.
+Nothing to improve.
 
-Follow these steps:
+And that’s intentional.
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+Why did I build this?
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+This hackathon gave me the freedom to build something without pressure.
+So instead of chasing usefulness, I chose honesty.
 
-# Step 3: Install the necessary dependencies.
-npm i
+My mind isn’t always logical.
+It doesn’t load properly.
+It jumps between thoughts.
+It feels too much about very little things.
 
-# Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
-```
+So I didn’t fight that.
+I coded it.
 
-**Edit a file directly in GitHub**
+This project exists because my brain needed somewhere to exist too.
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+What does it do?
 
-**Use GitHub Codespaces**
+Nothing important.
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+It doesn’t guide you.
+It doesn’t help you.
+It doesn’t solve anything.
 
-## What technologies are used for this project?
+It simply behaves — inconsistently, emotionally, quietly —
+like an overthinking mind on a calm night.
 
-This project is built with:
+Is it useful?
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
+No.
+And it’s not trying to be.
 
-## How can I deploy this project?
+This project doesn’t aim for impact, scalability, or correctness.
+It wasn’t built to impress.
 
-Simply open [Lovable](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and click on Share -> Publish.
+It was built to feel light.
 
-## Can I connect a custom domain to my Lovable project?
+Why this project is special to me
 
-Yes, you can!
+Because I didn’t polish it into something serious.
+I didn’t force it to make sense.
+I let it stay weird.
 
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
+While building it, I enjoyed coding without expectations —
+no outcomes, no pressure, no pretending.
 
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+Just creativity for the sake of it.
+
+What I learned
+
+That creativity feels better
+when you stop asking “what’s the use?”
+
+That coding can be playful.
+That useless things can still feel meaningful.
+And that sometimes, the best thing you build
+is something that simply exists.
+
+Final note
+
+If you’re here looking for:
+
+a solution → this isn’t it
+
+a product → not here
+
+a serious project → definitely not
+
+But if you’re okay with:
+
+weirdness
+
+honesty
+
+and a little overthinking
+
+Then welcome.
+This is not a project.
+And that’s the point.
